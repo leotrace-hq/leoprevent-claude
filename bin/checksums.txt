@@ -1,0 +1,6 @@
+version 0.2.53
+de35f56de86cd13887a4a1f4d83b30787421f16680be16cc1e2e415183cd369f  leoprevent-plugin-darwin-arm64
+ac2ee23e749dbe2a5a74f2b63e909431feb01cf5ec2bd57346332618359ea0db  leoprevent-plugin-darwin-amd64
+f250e3ae0f1cc5f14480e43df10ce1291121035f3758254ae804c481b59bf5f6  leoprevent-plugin-linux-amd64
+68adffb9204b631d6ac24ed0043c1800d83e1ae2866519603ee0f943fde9c7a6  leoprevent-plugin-linux-arm64
+48c9a2fa8553ae4e839c062f015d02a1f6d96100a2ba05c169c8d52852b8cb4a  leoprevent-plugin-windows-amd64.exe
